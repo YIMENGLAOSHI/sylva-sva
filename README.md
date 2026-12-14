@@ -1,5 +1,10 @@
 # SVA — Splicing Variant Audit（剪接变异效应审计）
 
+
+> [!NOTE]
+> **📌 仓库状态** · 🟢 活跃 · `Python` · 最近推送 2026-12-11 · 21 次提交 · **审计工具族**
+> 🏠 [账户主页](https://github.com/yimeng2026) ｜ 🗂 [全目录 garden-index](https://github.com/yimeng2026/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/yimeng2026/garden-registry)
+
 RIA（研究诚信评估）家族**第六层**：对剪接变异效应预测器（SpliceAI / CI-SpliceAI / SQUIRLS / MMSplice / MaxEntScan 等）做**独立、可复算、预设判废标准**的第三方审计。**不运行任何模型权重**，只用公开注释(GENCODE)、公开标签(ClinVar)与作者发布的变体级分数（CC-BY 4.0），执行 RIA 核心四硬规则。
 
 ## 已出结论（Under Suspicion，可翻案）
