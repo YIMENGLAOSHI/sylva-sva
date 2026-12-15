@@ -15,6 +15,8 @@ RIA（研究诚信评估）家族**第六层**：对剪接变异效应预测器�
 | 3 | DL 优势只是位置富集 | **REJECTED（被本审计否证）**：剔除经典位点后 SpliceAI−位置基线 ΔAUC=+0.182（95%CI 0.136–0.229，p=0.001）；位置单独已达 0.768 |
 | 4 | 基准 AUC/PPV 可代表临床 | **OVERCLAIM_BASE_RATE_MISMATCH**：基准先验 0.223(深)/0.518(全) vs 真实 0.004/0.098 → SpliceAI 深度内含子 PPV 0.806→0.055（NRR≈18） |
 | 5 | 逐类 AUC 可跨类比较 | **BENCHMARK_LIMITATION**：canonical 类 π=0.986 时 SQUIRLS AUC 0.358（低于随机），类内 AUC 塌缩 |
+| 6 | 深度内含子 curated 集：DL vs 位置基线 | SpliceAI 0.961 vs B1 0.602（Δ+0.359, p=0.001）；GERP/phyloP/SiPhy/DANN/CAPICE/SPiP 无增益，phastCons 显著劣于基线（证据档：numerically_reproduced） |
+| 7 | SPiP 大基准 n=99,616（π=1.93%） | 位置基线 \|DistSS\| AUC 0.9712 > SpliceAI 0.9520（Δ−0.019）；分层后 DL 有真实增量；prob_RF 样本外无泄漏（证据档：numerically_reproduced） |
 
 ## 运行（零 GPU）
 ```bash
@@ -31,14 +33,9 @@ GENCODE v44（527,765 剪接位点）· ClinVar variant_summary（1,104,528 内�
 ## 合规
 Apache-2.0（本审计代码/文档）；第三方按各自条款署名；SpliceAI 权重/预计算分数限非商业——本审计不使用权重。
 
-
-| #4 | 深度内含子 curated 集：DL vs 位置基线 | SpliceAI 0.961 vs B1 0.602（Δ+0.359, p=0.001）；GERP/phyloP/SiPhy/DANN/CAPICE/SPiP 无增益，phastCons 显著劣于基线 | numerically_reproduced |
-
 ## 发布
 
 本报告已存档于 Zenodo：concept DOI **10.5281/zenodo.24940147**（version 10.5281/zenodo.24940148），页面 https://zenodo.org/records/24940148（Report, CC-BY-4.0, 2026-12-07）。
-
-| #5 | SPiP 大基准 n=99,616（π=1.93%） | 位置基线 \|DistSS\| AUC 0.9712 > SpliceAI 0.9520（Δ−0.019）；分层后 DL 有真实增量；prob_RF 样本外无泄漏 | numerically_reproduced |
 
 ## 🔗 关联项目（千界花园）
 
