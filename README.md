@@ -37,6 +37,10 @@ Apache-2.0（本审计代码/文档）；第三方按各自条款署名；Splice
 
 本报告已存档于 Zenodo：concept DOI **10.5281/zenodo.24940147**（version 10.5281/zenodo.24940148），页面 https://zenodo.org/records/24940148（Report, CC-BY-4.0, 2026-12-07）。
 
+## License
+
+本项目以 [Apache License 2.0](LICENSE) 授权，版权行见 [LICENSE](LICENSE)；该文件为 Apache-2.0 标准全文，未对条款作任何修改。第三方署名与各自条款见 [NOTICE](NOTICE)。
+
 ## 🔗 关联项目（千界花园）
 
 | 项目 | 关系 |
